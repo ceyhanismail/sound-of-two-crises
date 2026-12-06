@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+scipy
+soundfile
+yfinance
+ipython
+pytrends  # only needed if data/google_trends_kurzarbeit_rezession.csv is deleted
